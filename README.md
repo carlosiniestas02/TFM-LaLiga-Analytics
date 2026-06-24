@@ -38,8 +38,8 @@ Para poder ejecutar los cuadernos y la aplicación web, es necesario descargar l
 Para garantizar la reproducibilidad del proyecto en un entorno local, se recomienda utilizar Python 3.10 y crear un entorno virtual aislado.
 
 **1. Clonar el repositorio:**
-`git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git`
-`cd TU_REPOSITORIO`
+`git clone https://github.com/carlosiniestas02/TFM-LaLiga-Analytics.git`
+`cd TFM-LaLiga-Analytics`
 
 **2. Crear y activar el entorno virtual:**
 
