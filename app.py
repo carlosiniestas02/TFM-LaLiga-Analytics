@@ -507,20 +507,20 @@ elif opcion == "6. Chatbot IA":
     st.title("🤖 Analista de Datos Inteligente")
     st.write("Consulta goles, tarjetas y resultados de cualquier temporada (2020-2026).")
 
-    import google.generativeai as genai
-    import re
     import os
-    import google.generativeai as genai
     import re
+    from dotenv import load_dotenv
+    import google.generativeai as genai
 
-    # 1. Configuración
+    load_dotenv()
+
     api_key = os.getenv("GEMINI_API_KEY")
-    
+
     if not api_key:
-        st.error("No se encontró la clave de Gemini. Por favor, configúrala en tu archivo .env local.")
-        st.stop() # Esto detiene la ejecución de esta pestaña sin romper el resto de la app
-        
-    genai.configure(api_key=api_key) 
+        st.error("No se encontró la clave de Gemini.")
+        st.stop()
+
+    genai.configure(api_key=api_key)
     model = genai.GenerativeModel("models/gemini-flash-latest")
 
 
